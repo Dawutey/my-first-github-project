@@ -1,0 +1,4 @@
+#ignoring some files here
+
+*.env
+*public/manifest.json
